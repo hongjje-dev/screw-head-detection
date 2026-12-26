@@ -1,0 +1,25 @@
+# build output
+/target/
+
+# your own settings, records, photos and models
+/settings.json
+/settings.json.*
+/products.json
+/reference.json
+/references.json
+/setup-reference.json
+/setup-checks.jsonl
+/debug_ui.json
+/faces/
+/records/
+/photos/
+/check/
+/models/
+/camera_tunings/
+*.rknn
+*.onnx
+*.pt
+*.so
+
+# made by the tests while they run
+/tests/tmp_settings_*

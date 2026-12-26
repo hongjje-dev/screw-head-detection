@@ -1,0 +1,15 @@
+data/public/
+data/raw/
+data/unpacked/
+data/private/**
+!data/private/**/
+!data/private/README.md
+!.gitkeep
+results/
+runs/
+work/
+.venv/
+__pycache__/
+.DS_Store
+*.onnx
+*.rknn

@@ -1,0 +1,60 @@
+{
+ "source": "auto",
+ "camera_width": 1920,
+ "camera_height": 1080,
+ "model": "",
+ "models_dir": "/opt/screw-rs/models",
+ "mode": "capture",
+ "conf": 0.15,
+ "use_reference": true,
+ "tolerance": 0.6,
+ "save_images": true,
+ "records_dir": "/opt/screw-rs/records",
+ "folder_interval": 3.0,
+ "port": 8080,
+ "jpeg_quality": 80,
+ "stream_width": 1280,
+ "remote_control": false,
+ "max_frame_age": 2.0,
+ "pen": "흰색",
+ "auto_save": true,
+ "save_max_side": 1920,
+ "save_quality": 88,
+ "records_max_gb": 3.0,
+ "conf_auto": false,
+ "conf_spot": 0.03,
+ "auto_face": true,
+ "tolerance_auto": true,
+ "line_reader": "new",
+ "recognize": "line",
+ "face_matcher": "new",
+ "face_photos": "turned",
+ "tuning_screen": "new",
+ "register_screen": "easy",
+ "setup_check": "on",
+ "setup_flow": "guided",
+ "size_guide": {
+  "PART-01": [
+   112,
+   84,
+   912,
+   684
+  ]
+ },
+ "camera_tuning": {
+  "format": "screw-rs camera-tuning 1",
+  "name": "example",
+  "saved_at": "2026-01-01T00:00:00",
+  "values": {
+   "ExposureAuto": "Off",
+   "ExposureTime": 20000.0,
+   "GainAuto": "Off",
+   "Gain": 0.0,
+   "Gamma": 1.0,
+   "BalanceWhiteAuto": "Off",
+   "BalanceRatio[Red]": 1.0,
+   "BalanceRatio[Green]": 1.0,
+   "BalanceRatio[Blue]": 1.0
+  }
+ }
+}

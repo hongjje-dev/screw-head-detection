@@ -1,0 +1,16 @@
+# systemd 서비스 예시. UserName 두 곳을 화면에 로그인하는 사용자 이름으로 바꾼다.
+[Unit]
+Description=screw-rs (나사 인식 연구 예제)
+After=network.target display-manager.service
+
+[Service]
+User=UserName
+WorkingDirectory=/opt/screw-rs
+# 창을 띄울 X 화면. 부팅 직후 화면이 아직 없으면 실패하고 3초 뒤에 다시 켠다
+Environment=DISPLAY=:0 XAUTHORITY=/home/UserName/.Xauthority
+ExecStart=/opt/screw-rs/screw-rs app /opt/screw-rs/settings.json
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=graphical.target

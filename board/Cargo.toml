@@ -1,0 +1,26 @@
+# eframe 과 glutin 은 vendor/ 의 고친 판을 쓴다 (vendor/CHANGES.md).
+
+[package]
+name = "screw-rs"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+publish = false
+
+[dependencies]
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "x11", "default_fonts"] }
+env_logger = { version = "0.11.12", default-features = false }
+image = { version = "0.25.10", default-features = false, features = ["jpeg"] }
+libc = "0.2.191"
+libloading = "0.9.1"
+raw-window-handle = "0.6.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["float_roundtrip"] }
+x11rb = { version = "0.13.2", default-features = false }
+
+[build-dependencies]
+cc = "1.13.0"
+
+[patch.crates-io]
+eframe = { path = "vendor/eframe" }
+glutin = { path = "vendor/glutin" }
